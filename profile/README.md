@@ -10,7 +10,8 @@ partners. You will see it as `unicef-drp` in web addresses. Other UNICEF teams p
 ***Not yet a member?*** Members can open our private repositories and our Discussions forum. UNICEF
 colleagues can ask to join by writing to [contact address to be confirmed].
 
-On this page: [get data](#get-unicef-data-in-a-few-lines) · [repositories](#our-repositories) · [handbooks](#our-handbooks) ·
+On this page: [get data](#get-unicef-data-in-a-few-lines) · [GeoSight and GeoRepo](#geosight-and-georepo) ·
+[repositories](#our-repositories) · [handbooks](#our-handbooks) ·
 [take part](#take-part) ·
 [licence](#licence-and-legal-notice)
 
@@ -73,6 +74,21 @@ The value is deaths per 1,000 live births, rounded here to two decimals, as down
 
 To find other indicators, run `search_indicators("mortality")` in R or Python, or
 `unicefdata, search(mortality)` in Stata.
+
+## GeoSight and GeoRepo
+
+Two open-source platforms for maps and boundaries. They work as a pair: GeoSight draws its maps on
+the boundaries that GeoRepo keeps.
+
+- [`GeoSight-OS`](https://github.com/unicef-drp/GeoSight-OS): GeoSight is UNICEF's web platform to
+  show and analyse indicators on maps. It makes geospatial data easy to reach and to share, in
+  support of risk-informed programming. Read the
+  [documentation](https://unicef-drp.github.io/GeoSight-OS-Documentation/).
+- [`GeoRepo-OS`](https://github.com/unicef-drp/GeoRepo-OS): GeoRepo is UNICEF's platform to store
+  administrative boundaries and to harmonise them as they change over time. Read the
+  [documentation](https://unicef-drp.github.io/GeoRepo-OS/).
+- [`georepo-data`](https://github.com/unicef-drp/georepo-data): boundaries exported from GeoRepo as
+  GeoJSON files, for those who want the files without calling GeoRepo.
 
 ## Our repositories
 
