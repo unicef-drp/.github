@@ -26,8 +26,8 @@ The members-only page is separate. It lives in
    - Is MIT for code and CC BY 4.0 for documentation the right default?
 2. **Contact address.** Replace `[contact address to be confirmed]` with a shared mailbox, not a
    personal address. It appears in `profile/README.md`, `SECURITY.md` and `CODE_OF_CONDUCT.md`.
-3. **Title of the landing page.** It reads "UNICEF on GitHub". The main UNICEF organisation is
-   [github.com/unicef](https://github.com/unicef), so check that this title does not claim too much.
+3. **Title of the landing page.** It reads "UNICEF-Analytics on GitHub", after the organisation's
+   display name. Question 6 of the email to Legal asks them to clear this use of the UNICEF name.
 4. **Name of the owner.** The organisation's display name on GitHub has been "UNICEF-Analytics"
    since 22 December 2026. The page says "UNICEF's data and analytics teams". Check that the two
    read well together.
