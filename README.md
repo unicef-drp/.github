@@ -22,8 +22,9 @@ The members-only page is separate. It lives in
    - Is a notice that reserves privileges and immunities enough, or does each licence need a rider?
    - Is "United Nations Children's Fund (UNICEF)" the right copyright line for every repository?
    - Is MIT for code and CC BY 4.0 for documentation the right default?
-2. **Contact address.** Replace `[contact address to be confirmed]` with a shared mailbox, not a
-   personal address. It appears in `profile/README.md`, `SECURITY.md` and `CODE_OF_CONDUCT.md`.
+2. **Contact address.** Settled on 22 December 2026: the contact is the form at
+   [data.unicef.org/contact](https://data.unicef.org/contact/), used in `profile/README.md`,
+   `SECURITY.md` and `CODE_OF_CONDUCT.md`.
 3. **Title of the landing page.** It reads "UNICEF-Analytics on GitHub", after the organisation's
    display name. Question 6 of the email to Legal asks them to clear this use of the UNICEF name.
 4. **Name of the owner.** The organisation's display name on GitHub has been "UNICEF-Analytics"
