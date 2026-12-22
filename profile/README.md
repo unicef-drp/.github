@@ -11,7 +11,7 @@ publish at [github.com/unicef](https://github.com/unicef).
 confirmed].
 
 On this page: [get data](#get-unicef-data-in-a-few-lines) · [repositories](#our-repositories) · [handbooks](#our-handbooks) ·
-[contributing](#contributing) · [questions and discussions](#questions-and-discussions) ·
+[take part](#take-part) ·
 [licence](#licence-and-legal-notice)
 
 ## Our mission
@@ -59,7 +59,8 @@ To find other indicators, run `search_indicators("mortality")` in R or Python, o
 
 ## Our repositories
 
-A selection of our public repositories, grouped by what they are for. The
+Our six main repositories are pinned just below this page. These are others worth knowing, grouped
+by what they are for. The
 [Repositories tab](https://github.com/orgs/unicef-drp/repositories?type=public) lists them all. Each
 repository also carries topics, so you can browse by subject:
 [child mortality](https://github.com/search?q=org%3Aunicef-drp+topic%3Achild-mortality+fork%3Atrue&type=repositories) ·
@@ -69,37 +70,12 @@ repository also carries topics, so you can browse by subject:
 [geospatial](https://github.com/search?q=org%3Aunicef-drp+topic%3Ageospatial+fork%3Atrue&type=repositories) ·
 [disaster preparedness](https://github.com/search?q=org%3Aunicef-drp+topic%3Adisaster-preparedness+fork%3Atrue&type=repositories).
 
-**Get UNICEF data**
+**Data and tools**
 
-- [`unicefData`](https://github.com/unicef-drp/unicefData): download UNICEF indicators in R, Python
-  and Stata.
-- [`sdmx-mcp`](https://github.com/unicef-drp/sdmx-mcp): a Model Context Protocol (MCP) server for
-  SDMX registries, so that AI assistants can query official statistics.
 - [`datalib-unicef`](https://github.com/unicef-drp/datalib-unicef): manage versioned, citable survey
   microdata in Stata, R and Python. It ships no data.
-
-**Shared tools**
-
-- [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit): the libraries of UNICEF's Chief
-  Statistician Office (CSO), one each for [R](https://github.com/unicef-drp/cso-toolkit/tree/develop/r),
-  [Python](https://github.com/unicef-drp/cso-toolkit/tree/develop/python) and
-  [Stata](https://github.com/unicef-drp/cso-toolkit/tree/develop/stata), with shared functions for
-  reproducible official statistics. Read the
-  [CSO Handbook](https://unicef-drp.github.io/cso-toolkit/handbook/).
-- [`mics-geocoding`](https://github.com/unicef-drp/mics-geocoding): a QGIS plugin to process the
-  geospatial data of household surveys: cluster centroids, displacement that protects privacy, and
-  geospatial covariates.
 - [`igrowup_update`](https://github.com/unicef-drp/igrowup_update): an update of the prevalence
   module of the IGROWUP Stata macro, used for child malnutrition estimates.
-
-**Maps and boundaries**
-
-- [`GeoSight-OS`](https://github.com/unicef-drp/GeoSight-OS): GeoSight, a web platform to show and
-  analyse indicators on maps. Read the
-  [documentation](https://unicef-drp.github.io/GeoSight-OS-Documentation/).
-- [`GeoRepo-OS`](https://github.com/unicef-drp/GeoRepo-OS): GeoRepo, a store for versioned
-  administrative boundary datasets. Read the
-  [documentation](https://unicef-drp.github.io/GeoRepo-OS/).
 
 **Emergencies and climate**
 
@@ -127,46 +103,21 @@ Two handbooks explain how we work. Both are free to read online.
   child-indicator data warehouse, which builds the regional and global aggregates published on
   [data.unicef.org](https://data.unicef.org/).
 - [The CSO Handbook](https://unicef-drp.github.io/cso-toolkit/handbook/): reproducible analytics in
-  R, Python and Stata with [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit), from UNICEF's
-  Chief Statistician Office.
+  R, Python and Stata with [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit), the libraries
+  of UNICEF's Chief Statistician Office (CSO), one each for [R](https://github.com/unicef-drp/cso-toolkit/tree/develop/r),
+  [Python](https://github.com/unicef-drp/cso-toolkit/tree/develop/python) and
+  [Stata](https://github.com/unicef-drp/cso-toolkit/tree/develop/stata).
 
-## Contributing
+## Take part
 
-We welcome bug reports, questions and pull requests. Start with our
-[contributing guide](https://github.com/unicef-drp/.github/blob/main/CONTRIBUTING.md). A repository
-that has its own `CONTRIBUTING.md` follows that file instead.
-
-## Code of Conduct
-
-Everyone who takes part in our repositories is expected to follow our
-[Code of Conduct](https://github.com/unicef-drp/.github/blob/main/CODE_OF_CONDUCT.md).
-
-## Questions and discussions
-
-Anyone can ask a question in the Issues tab of the repository it is about. Never post personal data
-or survey microdata in an issue.
-
-Members of the organisation also have a [Discussions](https://github.com/orgs/unicef-drp/discussions) forum. Only members can open it, so the
-links below work once you have joined. Start with the
-[welcome post](https://github.com/orgs/unicef-drp/discussions/1), which says what belongs in a discussion and what belongs in an issue.
-
-- [:mega: Announcements](https://github.com/orgs/unicef-drp/discussions/categories/announcements): news from the maintainers.
-- [:speech_balloon: General](https://github.com/orgs/unicef-drp/discussions/categories/general): anything that fits nowhere else.
-- [:bulb: Ideas](https://github.com/orgs/unicef-drp/discussions/categories/ideas): ideas that are not yet ready to be an issue.
-- [:pray: Q&A](https://github.com/orgs/unicef-drp/discussions/categories/q-a): ask how to do something.
-- [:raised_hands: Show and tell](https://github.com/orgs/unicef-drp/discussions/categories/show-and-tell): share something you built or learned.
-- [:ballot_box: Polls](https://github.com/orgs/unicef-drp/discussions/categories/polls): take a quick vote.
-
-Members with a question should start in Q&A.
-
-## Security
-
-Do not report a vulnerability in a public issue. Follow our
-[security policy](https://github.com/unicef-drp/.github/blob/main/SECURITY.md).
-
-## Contact us
-
-For anything else, write to [contact address to be confirmed].
+| If you want to | Go to |
+|---|---|
+| Ask a question or report a bug | The Issues tab of the repository it is about. Never post personal data or survey microdata in an issue. |
+| Contribute code or documentation | Our [contributing guide](https://github.com/unicef-drp/.github/blob/main/CONTRIBUTING.md). A repository that has its own `CONTRIBUTING.md` follows that file instead. |
+| Know what we expect of everyone | Our [Code of Conduct](https://github.com/unicef-drp/.github/blob/main/CODE_OF_CONDUCT.md). |
+| Talk with other members | Our [Discussions](https://github.com/orgs/unicef-drp/discussions) forum, which only members can open. |
+| Report a vulnerability | Our [security policy](https://github.com/unicef-drp/.github/blob/main/SECURITY.md). Do not report it in a public issue. |
+| Reach us about anything else | Write to [contact address to be confirmed]. |
 
 ## Licence and legal notice
 
