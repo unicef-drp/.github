@@ -98,8 +98,8 @@ For anything else, write to [contact address to be confirmed].
 The `LICENSE` file in each repository states the terms for that repository. A repository with no
 `LICENSE` file has not been licensed yet: open an issue there to ask. Our default for new code is the
 [MIT License](https://opensource.org/license/mit), with copyright held by the United Nations
-Children's Fund (UNICEF), and for documentation
-[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+Children's Fund (UNICEF), and for documentation the
+[Creative Commons Attribution 4.0](https://creativecommons.org/licenses/by/4.0/) licence.
 
 Data that you reach through this software stay under the terms of the organisation that provides
 them.
