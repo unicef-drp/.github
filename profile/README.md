@@ -2,9 +2,11 @@
 
 # UNICEF-Analytics on GitHub
 
-UNICEF-Analytics is where UNICEF's data and analytics teams publish the code behind our statistics
-on children: tools to get the data, the methods behind our estimates, and software we build with
-partners. You will see it as `unicef-drp` in web addresses. Other UNICEF teams publish at
+UNICEF-Analytics is the GitHub site of the Chief Statistician Office and the Data and Analytics
+Section of UNICEF's [Office of Strategy and Evidence – Innocenti](https://www.unicef.org/innocenti/),
+in Florence, Italy. Here we publish the code behind our statistics on children: tools to get the
+data, the methods behind our estimates, and software we build with partners. You will see it as
+`unicef-drp` in web addresses. Other UNICEF teams publish at
 [github.com/unicef](https://github.com/unicef).
 
 ***Not yet a member?*** Members can open our private repositories and our Discussions forum. UNICEF
