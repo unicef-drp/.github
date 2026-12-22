@@ -8,6 +8,9 @@ software we build with partners. Its address on GitHub is `github.com/unicef-drp
 
 Other UNICEF teams publish at [github.com/unicef](https://github.com/unicef).
 
+***Not yet a member?*** UNICEF colleagues can ask to join by writing to [contact address to be
+confirmed].
+
 ## Get UNICEF data in a few lines
 
 [`unicefData`](https://github.com/unicef-drp/unicefData) downloads indicators from the UNICEF Data
@@ -115,9 +118,24 @@ that has its own `CONTRIBUTING.md` follows that file instead.
 Everyone who takes part in our repositories is expected to follow our
 [Code of Conduct](https://github.com/unicef-drp/.github/blob/main/CODE_OF_CONDUCT.md).
 
+## Discussions
+
+Members of the organisation talk in our [Discussions](https://github.com/orgs/unicef-drp/discussions) forum. Only members can open it, so the
+links below work once you have joined. Start with the
+[welcome post](https://github.com/orgs/unicef-drp/discussions/1), which says what belongs in a discussion and what belongs in an issue.
+
+- [:mega: Announcements](https://github.com/orgs/unicef-drp/discussions/categories/announcements): news from the maintainers.
+- [:speech_balloon: General](https://github.com/orgs/unicef-drp/discussions/categories/general): anything that fits nowhere else.
+- [:bulb: Ideas](https://github.com/orgs/unicef-drp/discussions/categories/ideas): ideas that are not yet ready to be an issue.
+- [:pray: Q&A](https://github.com/orgs/unicef-drp/discussions/categories/q-a): ask how to do something.
+- [:raised_hands: Show and tell](https://github.com/orgs/unicef-drp/discussions/categories/show-and-tell): share something you built or learned.
+- [:ballot_box: Polls](https://github.com/orgs/unicef-drp/discussions/categories/polls): take a quick vote.
+
+Members with a question should start in Q&A.
+
 ## Questions
 
-Ask in the Issues tab of the repository your question is about. Never post personal data or survey
+If you are not a member, ask in the Issues tab of the repository your question is about. Never post personal data or survey
 microdata in an issue.
 
 ## Security
