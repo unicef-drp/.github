@@ -2,13 +2,13 @@
 
 # UNICEF-Analytics on GitHub
 
-Welcome. This organisation, UNICEF-Analytics, is where UNICEF's data and analytics teams publish the
-code behind our statistics on children: tools to get the data, the methods behind our estimates, and
-software we build with partners. Its address on GitHub is `github.com/unicef-drp`. Other UNICEF teams
-publish at [github.com/unicef](https://github.com/unicef).
+UNICEF-Analytics is where UNICEF's data and analytics teams publish the code behind our statistics
+on children: tools to get the data, the methods behind our estimates, and software we build with
+partners. You will see it as `unicef-drp` in web addresses. Other UNICEF teams publish at
+[github.com/unicef](https://github.com/unicef).
 
-***Not yet a member?*** UNICEF colleagues can ask to join by writing to [contact address to be
-confirmed].
+***Not yet a member?*** Members can open our private repositories and our Discussions forum. UNICEF
+colleagues can ask to join by writing to [contact address to be confirmed].
 
 On this page: [get data](#get-unicef-data-in-a-few-lines) · [repositories](#our-repositories) · [handbooks](#our-handbooks) ·
 [take part](#take-part) ·
@@ -17,12 +17,9 @@ On this page: [get data](#get-unicef-data-in-a-few-lines) · [repositories](#our
 ## Our mission
 
 UNICEF, the United Nations agency for children, works to protect the rights of every child,
-especially the most disadvantaged and those hardest to reach. Across more than 190 countries and
-territories, UNICEF does whatever it takes to help children survive, thrive and fulfil their
-potential.
-
-Data show where children are being left behind, and open code lets others check and reuse how those
-data are produced. Find out more at [unicef.org](https://www.unicef.org/) and explore the data at
+especially the most disadvantaged and those hardest to reach. Data show where children are being
+left behind, and open code lets others check and reuse how those data are produced. Find out more
+at [unicef.org](https://www.unicef.org/) and explore the data at
 [data.unicef.org](https://data.unicef.org/).
 
 ## Get UNICEF data in a few lines
@@ -36,7 +33,11 @@ R:
 ```r
 install.packages("unicefData")
 library(unicefData)
-df <- unicefData(indicator = "CME_MRY0T4", countries = c("ALB", "USA", "BRA"), year = "2015:2023")
+df <- unicefData(
+  indicator = "CME_MRY0T4",
+  countries = c("ALB", "USA", "BRA"),
+  year = "2015:2023"
+)
 ```
 
 Python:
@@ -44,7 +45,11 @@ Python:
 ```python
 # Install it first: pip install unicefdata
 from unicefdata import unicefData
-df = unicefData(indicator="CME_MRY0T4", countries=["ALB", "USA", "BRA"], year="2015:2023")
+df = unicefData(
+    indicator="CME_MRY0T4",
+    countries=["ALB", "USA", "BRA"],
+    year="2015:2023",
+)
 ```
 
 Stata:
@@ -72,10 +77,9 @@ To find other indicators, run `search_indicators("mortality")` in R or Python, o
 ## Our repositories
 
 Our six main repositories are pinned just below this page: they cover data access, shared libraries,
-statistics for AI assistants, maps, boundaries and survey geocoding. These are others worth knowing,
-grouped by what they are for. The
-[Repositories tab](https://github.com/orgs/unicef-drp/repositories?type=public) lists them all. Each
-repository also carries topics, so you can browse by subject:
+statistics for AI assistants, maps, boundaries and survey geocoding. Others worth knowing follow. The
+[Repositories tab](https://github.com/orgs/unicef-drp/repositories?type=public) lists them all, and
+you can browse by topic:
 [child mortality](https://github.com/search?q=org%3Aunicef-drp+topic%3Achild-mortality+fork%3Atrue&type=repositories) ·
 [nutrition](https://github.com/search?q=org%3Aunicef-drp+topic%3Anutrition+fork%3Atrue&type=repositories) ·
 [household surveys](https://github.com/search?q=org%3Aunicef-drp+topic%3Ahousehold-survey+fork%3Atrue&type=repositories) ·
@@ -115,11 +119,12 @@ repository also carries topics, so you can browse by subject:
 
 Two handbooks explain how we work. Both are free to read online.
 
-- [The DW Handbook](https://unicef-drp.github.io/DW-Production/): a methodology guide for UNICEF's
-  child-indicator data warehouse (DW), which builds the regional and global aggregates published on
+- [The DW Handbook](https://unicef-drp.github.io/DW-Production/): for readers who want to know how
+  our regional and global aggregates are built. It is a methodology guide for UNICEF's
+  child-indicator data warehouse (DW), which builds the aggregates published on
   [data.unicef.org](https://data.unicef.org/).
-- [The CSO Handbook](https://unicef-drp.github.io/cso-toolkit/handbook/): reproducible analytics in
-  R, Python and Stata with [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit), the libraries
+- [The CSO Handbook](https://unicef-drp.github.io/cso-toolkit/handbook/): for analysts who write R,
+  Python or Stata. It documents reproducible analytics with [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit), the libraries
   of UNICEF's Chief Statistician Office (CSO), one each for [R](https://github.com/unicef-drp/cso-toolkit/tree/develop/r),
   [Python](https://github.com/unicef-drp/cso-toolkit/tree/develop/python) and
   [Stata](https://github.com/unicef-drp/cso-toolkit/tree/develop/stata).
