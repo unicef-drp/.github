@@ -113,6 +113,9 @@ you can browse by topic:
 
 **Emergencies and climate**
 
+- [Global Child Hazard Database](https://gchd.unicef.org/) (GCHD): an open database of children's
+  exposure to hazards such as floods, droughts, heatwaves and fires, at national and subnational
+  levels. Its code is at [`unicef/GCHD`](https://github.com/unicef/GCHD), in UNICEF's main account.
 - [`Ahead-of-the-Storm`](https://github.com/unicef-drp/Ahead-of-the-Storm): a dashboard that shows
   hurricane forecasts and the risk to people, schools, health centres and infrastructure.
 - [`Ahead-of-the-Storm-DATAPIPELINE`](https://github.com/unicef-drp/Ahead-of-the-Storm-DATAPIPELINE):
