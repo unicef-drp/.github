@@ -10,7 +10,7 @@ publish at [github.com/unicef](https://github.com/unicef).
 ***Not yet a member?*** UNICEF colleagues can ask to join by writing to [contact address to be
 confirmed].
 
-On this page: [get data](#get-unicef-data-in-a-few-lines) · [repositories](#our-repositories) ·
+On this page: [get data](#get-unicef-data-in-a-few-lines) · [repositories](#our-repositories) · [handbooks](#our-handbooks) ·
 [contributing](#contributing) · [questions and discussions](#questions-and-discussions) ·
 [licence](#licence-and-legal-notice)
 
@@ -115,6 +115,17 @@ repository also carries topics, so you can browse by subject:
   the analyses and charts behind the report *An Uneven Chance of Survival*.
 - [`Shiny_regional_aggregate`](https://github.com/unicef-drp/Shiny_regional_aggregate): an R package
   and Shiny app to calculate regional aggregates.
+
+## Our handbooks
+
+Two handbooks explain how we work. Both are free to read online.
+
+- [The DW Handbook](https://unicef-drp.github.io/DW-Production/): a methodology guide for UNICEF's
+  child-indicator data warehouse, which builds the regional and global aggregates published on
+  [data.unicef.org](https://data.unicef.org/).
+- [The CSO Handbook](https://unicef-drp.github.io/cso-toolkit/handbook/): reproducible analytics in
+  R, Python and Stata with [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit), from UNICEF's
+  Chief Statistician Office.
 
 ## Contributing
 
