@@ -4,12 +4,26 @@
 
 Welcome. This organisation, UNICEF-Analytics, is where UNICEF's data and analytics teams publish the
 code behind our statistics on children: tools to get the data, the methods behind our estimates, and
-software we build with partners. Its address on GitHub is `github.com/unicef-drp`.
-
-Other UNICEF teams publish at [github.com/unicef](https://github.com/unicef).
+software we build with partners. Its address on GitHub is `github.com/unicef-drp`. Other UNICEF teams
+publish at [github.com/unicef](https://github.com/unicef).
 
 ***Not yet a member?*** UNICEF colleagues can ask to join by writing to [contact address to be
 confirmed].
+
+On this page: [get data](#get-unicef-data-in-a-few-lines) · [repositories](#our-repositories) ·
+[contributing](#contributing) · [questions and discussions](#questions-and-discussions) ·
+[licence](#licence-and-legal-notice)
+
+## Our mission
+
+UNICEF, the United Nations agency for children, works to protect the rights of every child,
+especially the most disadvantaged and those hardest to reach. Across more than 190 countries and
+territories, UNICEF does whatever it takes to help children survive, thrive and fulfil their
+potential.
+
+Data show where children are being left behind, and open code lets others check and reuse how those
+data are produced. Find out more at [unicef.org](https://www.unicef.org/) and explore the data at
+[data.unicef.org](https://data.unicef.org/).
 
 ## Get UNICEF data in a few lines
 
@@ -43,7 +57,17 @@ unicefdata, indicator(CME_MRY0T4) countries(ALB USA BRA) year(2015:2023) clear
 To find other indicators, run `search_indicators("mortality")` in R or Python, or
 `unicefdata, search(mortality)` in Stata.
 
-## Where to start
+## Our repositories
+
+A selection of our public repositories, grouped by what they are for. The
+[Repositories tab](https://github.com/orgs/unicef-drp/repositories?type=public) lists them all. Each
+repository also carries topics, so you can browse by subject:
+[child mortality](https://github.com/search?q=org%3Aunicef-drp+topic%3Achild-mortality+fork%3Atrue&type=repositories) ·
+[nutrition](https://github.com/search?q=org%3Aunicef-drp+topic%3Anutrition+fork%3Atrue&type=repositories) ·
+[household surveys](https://github.com/search?q=org%3Aunicef-drp+topic%3Ahousehold-survey+fork%3Atrue&type=repositories) ·
+[SDMX](https://github.com/search?q=org%3Aunicef-drp+topic%3Asdmx+fork%3Atrue&type=repositories) ·
+[geospatial](https://github.com/search?q=org%3Aunicef-drp+topic%3Ageospatial+fork%3Atrue&type=repositories) ·
+[disaster preparedness](https://github.com/search?q=org%3Aunicef-drp+topic%3Adisaster-preparedness+fork%3Atrue&type=repositories).
 
 **Get UNICEF data**
 
@@ -92,21 +116,6 @@ To find other indicators, run `search_indicators("mortality")` in R or Python, o
 - [`Shiny_regional_aggregate`](https://github.com/unicef-drp/Shiny_regional_aggregate): an R package
   and Shiny app to calculate regional aggregates.
 
-All public repositories are listed under the
-[Repositories tab](https://github.com/orgs/unicef-drp/repositories?type=public).
-
-## Our mission
-
-UNICEF, the United Nations agency for children, works to protect the rights of every child,
-especially the most disadvantaged and those hardest to reach. Across more than 190 countries and
-territories, UNICEF does whatever it takes to help children survive, thrive and fulfil their
-potential.
-
-Data show where
-children are being left behind, and open code lets others check and reuse how those data are
-produced. Find out more at [unicef.org](https://www.unicef.org/) and explore the data at
-[data.unicef.org](https://data.unicef.org/).
-
 ## Contributing
 
 We welcome bug reports, questions and pull requests. Start with our
@@ -118,9 +127,12 @@ that has its own `CONTRIBUTING.md` follows that file instead.
 Everyone who takes part in our repositories is expected to follow our
 [Code of Conduct](https://github.com/unicef-drp/.github/blob/main/CODE_OF_CONDUCT.md).
 
-## Discussions
+## Questions and discussions
 
-Members of the organisation talk in our [Discussions](https://github.com/orgs/unicef-drp/discussions) forum. Only members can open it, so the
+Anyone can ask a question in the Issues tab of the repository it is about. Never post personal data
+or survey microdata in an issue.
+
+Members of the organisation also have a [Discussions](https://github.com/orgs/unicef-drp/discussions) forum. Only members can open it, so the
 links below work once you have joined. Start with the
 [welcome post](https://github.com/orgs/unicef-drp/discussions/1), which says what belongs in a discussion and what belongs in an issue.
 
@@ -132,11 +144,6 @@ links below work once you have joined. Start with the
 - [:ballot_box: Polls](https://github.com/orgs/unicef-drp/discussions/categories/polls): take a quick vote.
 
 Members with a question should start in Q&A.
-
-## Questions
-
-If you are not a member, ask in the Issues tab of the repository your question is about. Never post personal data or survey
-microdata in an issue.
 
 ## Security
 
