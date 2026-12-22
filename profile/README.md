@@ -8,6 +8,38 @@ software we build with partners.
 
 Other UNICEF teams publish at [github.com/unicef](https://github.com/unicef).
 
+## Get UNICEF data in a few lines
+
+[`unicefData`](https://github.com/unicef-drp/unicefData) downloads indicators from the UNICEF Data
+Warehouse. It is published on CRAN for R, on PyPI for Python and on SSC for Stata. This example
+fetches the under-five mortality rate for Albania, the United States and Brazil from 2015 to 2023.
+
+R:
+
+```r
+install.packages("unicefData")
+library(unicefData)
+df <- unicefData(indicator = "CME_MRY0T4", countries = c("ALB", "USA", "BRA"), year = "2015:2023")
+```
+
+Python:
+
+```python
+# Install it first: pip install unicefdata
+from unicefdata import unicefData
+df = unicefData(indicator="CME_MRY0T4", countries=["ALB", "USA", "BRA"], year="2015:2023")
+```
+
+Stata:
+
+```stata
+ssc install unicefdata
+unicefdata, indicator(CME_MRY0T4) countries(ALB USA BRA) year(2015:2023) clear
+```
+
+To find other indicators, run `search_indicators("mortality")` in R or Python, or
+`unicefdata, search(mortality)` in Stata.
+
 ## Where to start
 
 **Get UNICEF data**
@@ -62,8 +94,12 @@ All public repositories are listed under the
 
 ## Our mission
 
-UNICEF works in over 190 countries and territories to save children's lives, to defend their rights,
-and to help them fulfil their potential, from early childhood through adolescence. Data show where
+UNICEF, the United Nations agency for children, works to protect the rights of every child,
+especially the most disadvantaged and those hardest to reach. Across more than 190 countries and
+territories, UNICEF does whatever it takes to help children survive, thrive and fulfil their
+potential.
+
+Data show where
 children are being left behind, and open code lets others check and reuse how those data are
 produced. Find out more at [unicef.org](https://www.unicef.org/) and explore the data at
 [data.unicef.org](https://data.unicef.org/).
