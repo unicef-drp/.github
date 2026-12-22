@@ -28,8 +28,9 @@ The members-only page is separate. It lives in
    personal address. It appears in `profile/README.md`, `SECURITY.md` and `CODE_OF_CONDUCT.md`.
 3. **Title of the landing page.** It reads "UNICEF on GitHub". The main UNICEF organisation is
    [github.com/unicef](https://github.com/unicef), so check that this title does not claim too much.
-4. **Name of the owner.** The page says "UNICEF's data and analytics teams". The organisation's
-   display name on GitHub says something else. Choose one name and use it in both places.
+4. **Name of the owner.** The organisation's display name on GitHub has been "UNICEF-Analytics"
+   since 22 December 2026. The page says "UNICEF's data and analytics teams". Check that the two
+   read well together.
 5. **Use of the UNICEF name and emblem.** Confirm that the page, and any logo added to the
    organisation's profile, follow the brand rules.
 6. **Remove the draft marks.** Delete the comment on the first line of `profile/README.md` and the
