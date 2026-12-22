@@ -8,7 +8,7 @@ partners. You will see it as `unicef-drp` in web addresses. Other UNICEF teams p
 [github.com/unicef](https://github.com/unicef).
 
 ***Not yet a member?*** Members can open our private repositories and our Discussions forum. UNICEF
-colleagues can ask to join by writing to [contact address to be confirmed].
+colleagues can ask to join through the [contact form](https://data.unicef.org/contact/) on data.unicef.org.
 
 On this page: [get data](#get-unicef-data-in-a-few-lines) · [GeoSight and GeoRepo](#geosight-and-georepo) ·
 [repositories](#our-repositories) · [handbooks](#our-handbooks) ·
