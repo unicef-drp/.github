@@ -6,8 +6,9 @@ This policy applies to every repository in `unicef-drp` that does not have its o
 
 **Do not report a security vulnerability in a public issue, pull request or discussion.**
 
-Write to [contact address to be confirmed] instead. We will acknowledge your report as soon as we
-can. If you hear nothing, write again in case your first message did not reach us.
+Use the [contact form](https://data.unicef.org/contact/) on data.unicef.org instead, and say that your
+message is a security report about `unicef-drp` on GitHub. We will acknowledge your report as soon
+as we can. If you hear nothing, write again in case your first message did not reach us.
 
 ## What to include
 
