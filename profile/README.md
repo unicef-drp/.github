@@ -1,10 +1,10 @@
 <!-- DRAFT. Not public yet. The open points are listed in the README at the top of this repository. -->
 
-# UNICEF on GitHub
+# UNICEF-Analytics on GitHub
 
-Welcome. This organisation, `unicef-drp`, is where UNICEF's data and analytics teams publish the
+Welcome. This organisation, UNICEF-Analytics, is where UNICEF's data and analytics teams publish the
 code behind our statistics on children: tools to get the data, the methods behind our estimates, and
-software we build with partners.
+software we build with partners. Its address on GitHub is `github.com/unicef-drp`.
 
 Other UNICEF teams publish at [github.com/unicef](https://github.com/unicef).
 
@@ -53,8 +53,8 @@ To find other indicators, run `search_indicators("mortality")` in R or Python, o
 
 **Shared tools**
 
-- [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit): shared R helpers and templates from
-  the Chief Statistician's Office for reproducible analytics. Read the
+- [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit): shared functions in R, Python and Stata
+  for reproducible official statistics, from UNICEF's Chief Statistician Office. Read the
   [CSO Handbook](https://unicef-drp.github.io/cso-toolkit/handbook/).
 - [`mics-geocoding`](https://github.com/unicef-drp/mics-geocoding): a QGIS plugin to process the
   geospatial data of household surveys: cluster centroids, displacement that protects privacy, and
