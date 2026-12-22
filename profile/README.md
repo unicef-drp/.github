@@ -133,7 +133,7 @@ Two handbooks explain how we work. Both are free to read online.
 | Know what we expect of everyone | Our [Code of Conduct](https://github.com/unicef-drp/.github/blob/main/CODE_OF_CONDUCT.md). |
 | Talk with other members | Our [Discussions](https://github.com/orgs/unicef-drp/discussions) forum, which only members can open. UNICEF colleagues can ask to join: see ["Not yet a member?"](#unicef-analytics-on-github) at the top of this page. |
 | Report a vulnerability | Our [security policy](https://github.com/unicef-drp/.github/blob/main/SECURITY.md). Do not report it in a public issue. |
-| Reach us about anything else | Write to [contact address to be confirmed]. |
+| Reach us about anything else | Use the [contact form](https://data.unicef.org/contact/) on data.unicef.org. |
 
 Never put personal data, survey microdata or passwords in an issue or a pull request.
 
