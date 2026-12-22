@@ -1,0 +1,118 @@
+<!-- DRAFT. Not public yet. The open points are listed in the README at the top of this repository. -->
+
+# UNICEF on GitHub
+
+Welcome. This organisation, `unicef-drp`, is where UNICEF's data and analytics teams publish the
+code behind our statistics on children: tools to get the data, the methods behind our estimates, and
+software we build with partners.
+
+Other UNICEF teams publish at [github.com/unicef](https://github.com/unicef).
+
+## Where to start
+
+**Get UNICEF data**
+
+- [`unicefData`](https://github.com/unicef-drp/unicefData): download UNICEF indicators in R, Python
+  and Stata.
+- [`sdmx-mcp`](https://github.com/unicef-drp/sdmx-mcp): a Model Context Protocol (MCP) server for
+  SDMX registries, so that AI assistants can query official statistics.
+- [`datalib-unicef`](https://github.com/unicef-drp/datalib-unicef): manage versioned, citable survey
+  microdata in Stata, R and Python. It ships no data.
+
+**Shared tools**
+
+- [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit): shared R helpers and templates from
+  the Chief Statistician's Office for reproducible analytics. Read the
+  [CSO Handbook](https://unicef-drp.github.io/cso-toolkit/handbook/).
+- [`mics-geocoding`](https://github.com/unicef-drp/mics-geocoding): a QGIS plugin to process the
+  geospatial data of household surveys: cluster centroids, displacement that protects privacy, and
+  geospatial covariates.
+- [`igrowup_update`](https://github.com/unicef-drp/igrowup_update): an update of the prevalence
+  module of the IGROWUP Stata macro, used for child malnutrition estimates.
+
+**Maps and boundaries**
+
+- [`GeoSight-OS`](https://github.com/unicef-drp/GeoSight-OS): GeoSight, a web platform to show and
+  analyse indicators on maps. Read the
+  [documentation](https://unicef-drp.github.io/GeoSight-OS-Documentation/).
+- [`GeoRepo-OS`](https://github.com/unicef-drp/GeoRepo-OS): GeoRepo, a store for versioned
+  administrative boundary datasets. Read the
+  [documentation](https://unicef-drp.github.io/GeoRepo-OS/).
+
+**Emergencies and climate**
+
+- [`Ahead-of-the-Storm`](https://github.com/unicef-drp/Ahead-of-the-Storm): a dashboard that shows
+  hurricane forecasts and the risk to people, schools, health centres and infrastructure.
+- [`Ahead-of-the-Storm-DATAPIPELINE`](https://github.com/unicef-drp/Ahead-of-the-Storm-DATAPIPELINE):
+  the pipeline that prepares the dashboard's impact data.
+- [`TC-ECMWF-Forecast-Pipeline`](https://github.com/unicef-drp/TC-ECMWF-Forecast-Pipeline): a
+  pipeline that downloads and processes ECMWF tropical cyclone ensemble forecasts.
+
+**Estimates and reports**
+
+- [`CME-UN-IGME-Subnational-Estimates`](https://github.com/unicef-drp/CME-UN-IGME-Subnational-Estimates):
+  the R pipeline for UN IGME subnational child mortality estimates.
+- [`under-five-mortality-risk-factors`](https://github.com/unicef-drp/under-five-mortality-risk-factors):
+  the analyses and charts behind the report *An Uneven Chance of Survival*.
+- [`Shiny_regional_aggregate`](https://github.com/unicef-drp/Shiny_regional_aggregate): an R package
+  and Shiny app to calculate regional aggregates.
+
+All public repositories are listed under the
+[Repositories tab](https://github.com/orgs/unicef-drp/repositories?type=public).
+
+## Our mission
+
+UNICEF works in over 190 countries and territories to save children's lives, to defend their rights,
+and to help them fulfil their potential, from early childhood through adolescence. Data show where
+children are being left behind, and open code lets others check and reuse how those data are
+produced. Find out more at [unicef.org](https://www.unicef.org/) and explore the data at
+[data.unicef.org](https://data.unicef.org/).
+
+## Contributing
+
+We welcome bug reports, questions and pull requests. Start with our
+[contributing guide](https://github.com/unicef-drp/.github/blob/main/CONTRIBUTING.md). A repository
+that has its own `CONTRIBUTING.md` follows that file instead.
+
+## Code of Conduct
+
+Everyone who takes part in our repositories is expected to follow our
+[Code of Conduct](https://github.com/unicef-drp/.github/blob/main/CODE_OF_CONDUCT.md).
+
+## Questions
+
+Ask in the Issues tab of the repository your question is about. Never post personal data or survey
+microdata in an issue.
+
+## Security
+
+Do not report a vulnerability in a public issue. Follow our
+[security policy](https://github.com/unicef-drp/.github/blob/main/SECURITY.md).
+
+## Contact
+
+For anything else, write to [contact address to be confirmed].
+
+## Licence and legal notice
+
+The `LICENSE` file in each repository states the terms for that repository. A repository with no
+`LICENSE` file has not been licensed yet: open an issue there to ask. Our default for new code is the
+[MIT License](https://opensource.org/license/mit), with copyright held by the United Nations
+Children's Fund (UNICEF), and for documentation
+[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+
+Data that you reach through this software stay under the terms of the organisation that provides
+them.
+
+Nothing in or relating to these repositories or their licences will be deemed a waiver, express or
+implied, of any of the privileges and immunities of the United Nations, including its subsidiary
+organs, pursuant to the Convention on the Privileges and Immunities of the United Nations, 1946, or
+otherwise.
+
+The licences give no right to use the name or emblem of UNICEF or of the United Nations. Using our
+code does not mean that UNICEF endorses you, your organisation or your product.
+
+The software is provided as it is, with no commitment to support or maintain it. The content of
+these repositories does not necessarily reflect the official position of UNICEF. Maps and boundaries
+do not reflect a position by UNICEF on the legal status of any country or territory or the
+delimitation of any frontiers.
