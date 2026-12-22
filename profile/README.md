@@ -80,8 +80,11 @@ repository also carries topics, so you can browse by subject:
 
 **Shared tools**
 
-- [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit): shared functions in R, Python and Stata
-  for reproducible official statistics, from UNICEF's Chief Statistician Office. Read the
+- [`cso-toolkit`](https://github.com/unicef-drp/cso-toolkit): the libraries of UNICEF's Chief
+  Statistician Office (CSO), one each for [R](https://github.com/unicef-drp/cso-toolkit/tree/develop/r),
+  [Python](https://github.com/unicef-drp/cso-toolkit/tree/develop/python) and
+  [Stata](https://github.com/unicef-drp/cso-toolkit/tree/develop/stata), with shared functions for
+  reproducible official statistics. Read the
   [CSO Handbook](https://unicef-drp.github.io/cso-toolkit/handbook/).
 - [`mics-geocoding`](https://github.com/unicef-drp/mics-geocoding): a QGIS plugin to process the
   geospatial data of household surveys: cluster centroids, displacement that protects privacy, and
