@@ -164,7 +164,7 @@ Members with a question should start in Q&A.
 Do not report a vulnerability in a public issue. Follow our
 [security policy](https://github.com/unicef-drp/.github/blob/main/SECURITY.md).
 
-## Contact
+## Contact us
 
 For anything else, write to [contact address to be confirmed].
 
