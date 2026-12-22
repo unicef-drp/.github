@@ -1,8 +1,8 @@
 # .github
 
-**Status: draft. This repository is private until the open points below are settled.**
+**Status: public since 22 December 2026. The open points below are still to be settled.**
 
-This repository holds the public face of the `unicef-drp` organisation on GitHub. Once it is made
+This repository holds the public face of the `unicef-drp` organisation on GitHub. Because it is
 public, GitHub does two things with it:
 
 - It shows [`profile/README.md`](profile/README.md) to everyone at
@@ -11,12 +11,10 @@ public, GitHub does two things with it:
   [`SECURITY.md`](SECURITY.md) to every repository in the organisation that has no such file of its
   own.
 
-While the repository is private, neither happens.
-
 The members-only page is separate. It lives in
 [`.github-private`](https://github.com/unicef-drp/.github-private).
 
-## Open points before this goes public
+## Open points
 
 1. **Legal clearance.** UNICEF's legal office reviews the section "Licence and legal notice" in
    `profile/README.md` and the section "Licence of your contribution" in `CONTRIBUTING.md`. The
@@ -33,7 +31,8 @@ The members-only page is separate. It lives in
    read well together.
 5. **Use of the UNICEF name and emblem.** Confirm that the page, and any logo added to the
    organisation's profile, follow the brand rules.
-6. **Remove the draft marks.** Delete the comment on the first line of `profile/README.md` and the
+6. **Remove the status marks.** Once the points above are settled, delete the comment on the first
+   line of `profile/README.md` and the
    status line at the top of this file.
 
 ## What this repository does not do
